@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Yerba Mala · Mates, combos y yerbas</title>
+<meta name="description" content="Combos de mate, mates, bombillas, canastas y yerbas. Precios y stock al día. Te mandamos foto real de tu unidad antes de pagar." />
+<meta property="og:title" content="Yerba Mala · Catálogo con precios al día" />
+<meta property="og:description" content="Combos, mates y yerbas. Foto real de tu unidad antes de pagar. Entregas en Zona Sur y CABA, envíos a todo el país." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#2F4A32" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+--verde: #2F4A32;
+--verde-2: #243a27;
+--crema: #F3EBDD;
+--crema-2: #E9DEC9;
+--negro: #1C1C1A;
+--terracota: #C4633F;
+--terracota-2: #a9512f;
+--blanco: #FFFDF8;
+--gris: #6b675f;
+--radio: 16px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--crema); color: var(--negro); line-height: 1.45; padding-bottom: 96px; }
+.display { font-family: "Archivo Black", "DM Sans", sans-serif; text-transform: uppercase; letter-spacing: .2px; }
+a { color: inherit; }
+/* Barra superior */
+.topbar { background: var(--negro); color: var(--crema); font-size: .8rem; text-align: center; padding: 7px 12px; font-weight: 500; }
+.topbar b { color: #f0b89f; }
+/* Hero */
+header.hero { background: var(--verde); color: var(--crema); padding: 28px 18px 30px; }
+.hero-in { max-width: 1040px; margin: 0 auto; }
+.brand { font-size: 1rem; letter-spacing: 3px; opacity: .9; }
+.hero h1 { font-size: clamp(1.9rem, 7vw, 3.1rem); line-height: 1.02; margin: 10px 0 12px; }
+.hero h1 .caja { background: var(--terracota); color: var(--crema); padding: 0 .22em; border-radius: 10px; display: inline-block; }
+.hero p.sub { font-size: 1.02rem; max-width: 560px; opacity: .95; }
+.hero-ctas { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: none; cursor: pointer; text-decoration: none; font-family: inherit; font-weight: 700; font-size: .95rem; border-radius: 12px; padding: 12px 18px; transition: transform .1s, background .15s; }
+.btn:active { transform: scale(.98); }
+.btn-terra { background: var(--terracota); color: var(--crema); }
+.btn-terra:hover { background: var(--terracota-2); }
+.btn-crema { background: var(--crema); color: var(--verde); }
+.btn-verde { background: var(--verde); color: var(--crema); }
+.btn-verde:hover { background: var(--verde-2); }
+.btn-linea { background: transparent; color: var(--verde); border: 2px solid var(--verde); }
+/* Confianza */
+.trust { max-width: 1040px; margin: -16px auto 0; padding: 0 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; position: relative; }
+.trust div { background: var(--blanco); border-radius: 14px; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; box-shadow: 0 4px 14px rgba(28,28,26,.07); font-size: .86rem; }
+.trust svg { flex: 0 0 26px; color: var(--terracota); }
+.trust strong { display: block; font-size: .9rem; color: var(--verde); }
+/* Herramientas */
+.toolbar { max-width: 1040px; margin: 22px auto 0; padding: 0 14px; position: sticky; top: 0; z-index: 20; background: var(--crema); padding-top: 10px; padding-bottom: 8px; }
+.search { width: 100%; padding: 12px 14px; border: 2px solid var(--crema-2); border-radius: 12px; font-size: 1rem; font-family: inherit; background: var(--blanco); outline: none; }
+.search:focus { border-color: var(--verde); }
+.filters { display: flex; gap: 8px; overflow-x: auto; padding: 10px 0 2px; scrollbar-width: none; }
+.filters::-webkit-scrollbar { display: none; }
+.chip { border: 2px solid var(--verde); background: transparent; color: var(--verde); padding: 7px 14px; border-radius: 99px; font-size: .86rem; font-weight: 700; cursor: pointer; white-space: nowrap; font-family: inherit; }
+.chip.on { background: var(--verde); color: var(--crema); }
+main { max-width: 1040px; margin: 0 auto; padding: 8px 14px; }
+.sec-title { font-size: 1.25rem; color: var(--verde); margin: 22px 0 4px; }
+.sec-sub { color: var(--gris); font-size: .9rem; margin-bottom: 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.grid.combos { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.card { background: var(--blanco); border-radius: var(--radio); overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 2px 10px rgba(28,28,26,.06); }
+.card.combo { border: 3px solid var(--terracota); }
+.thumb { position: relative; aspect-ratio: 4 / 3; background: var(--crema-2); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumb .ph { display: flex; flex-direction: column; align-items: center; gap: 8px; color: var(--verde); text-align: center; padding: 14px; }
+.thumb .ph svg { width: 64px; height: 64px; }
+.thumb .ph span { font-size: .8rem; font-weight: 700; }
+.badge { position: absolute; top: 10px; left: 10px; background: var(--terracota); color: var(--crema); font-size: .7rem; font-weight: 700; padding: 4px 9px; border-radius: 8px; text-transform: uppercase; letter-spacing: .5px; }
+.badge.low { left: auto; right: 10px; background: var(--negro); }
+.body { padding: 14px; display: flex; flex-direction: column; flex: 1; }
+.sku { font-size: .72rem; font-weight: 700; color: var(--terracota); letter-spacing: .6px; text-transform: uppercase; }
+.name { font-size: 1rem; font-weight: 700; margin: 4px 0 2px; }
+.incl { font-size: .82rem; color: var(--gris); }
+.price { font-family: "Archivo Black", sans-serif; font-size: 1.5rem; color: var(--verde); margin-top: 8px; }
+.vig { font-size: .74rem; color: var(--gris); }
+.acts { margin-top: auto; padding-top: 12px; display: grid; gap: 8px; }
+.acts .btn { width: 100%; padding: 11px 12px; font-size: .9rem; }
+.acts .btn.added { background: var(--verde); color: var(--crema); border-color: var(--verde); }
+/* Cómo comprar */
+.pasos { background: var(--verde); color: var(--crema); border-radius: 20px; padding: 22px 18px; margin: 30px 0 10px; }
+.pasos h2 { font-size: 1.25rem; margin-bottom: 14px; }
+.pasos ol { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.pasos li { background: rgba(243,235,221,.1); border-radius: 14px; padding: 12px; font-size: .9rem; }
+.pasos li b { display: block; font-family: "Archivo Black", sans-serif; color: #f0b89f; font-size: 1.3rem; }
+.fallback { text-align: center; padding: 34px 16px; background: var(--blanco); border-radius: var(--radio); grid-column: 1 / -1; }
+.fallback strong { display: block; margin-bottom: 12px; color: var(--verde); }
+footer { max-width: 1040px; margin: 26px auto 0; padding: 18px 14px; font-size: .84rem; color: var(--gris); border-top: 2px solid var(--crema-2); }
+footer p + p { margin-top: 8px; }
+.link-btn { color: var(--verde); font-weight: 700; background: none; border: none; text-decoration: underline; cursor: pointer; font-size: inherit; font-family: inherit; }
+/* Barra de pedido */
+.bag { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--negro); color: var(--crema); padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); display: none; }
+.bag.show { display: block; }
+.bag-in { max-width: 1040px; margin: 0 auto; display: flex; align-items: center; gap: 10px; }
+.bag-info { flex: 1; font-size: .85rem; line-height: 1.25; }
+.bag-info b { font-family: "Archivo Black", sans-serif; font-size: 1.1rem; display: block; }
+.bag .btn { padding: 11px 14px; }
+.bag .clear { background: none; border: none; color: var(--crema); opacity: .7; font-size: .78rem; text-decoration: underline; cursor: pointer; font-family: inherit; }
+/* Modal */
+.modal-bg { position: fixed; inset: 0; background: rgba(28,28,26,.6); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 100; }
+.modal-bg.open { display: flex; }
+.modal { background: var(--blanco); border-radius: 18px; max-width: 440px; width: 100%; padding: 20px; }
+.modal h3 { color: var(--verde); margin-bottom: 8px; font-size: 1.1rem; }
+.modal p { font-size: .86rem; color: var(--gris); margin-bottom: 10px; }
+.modal label { display: block; font-size: .84rem; font-weight: 700; margin: 10px 0 4px; }
+.modal input { width: 100%; padding: 10px; border: 2px solid var(--crema-2); border-radius: 10px; font-size: .95rem; font-family: inherit; }
+.modal-acts { display: flex; gap: 8px; margin-top: 16px; }
+.modal-acts .btn { flex: 1; }
+</style>
+</head>
+<body>
+<div class="topbar">Precios y stock al día · <b>Te mandamos foto real de tu unidad antes de pagar</b></div>
+<header class="hero">
+<div class="hero-in">
+<div class="brand display">Yerba Mala</div>
+<h1 class="display">El mate que ves<br>es el <span class="caja">que te llega</span></h1>
+<p class="sub">Combos listos para arrancar o para regalar, mates, bombillas, canastas y yerbas. Elegí, escribinos y te mandamos la foto de la unidad exacta.</p>
+<div class="hero-ctas">
+<a class="btn btn-terra" href="#combos">Ver combos</a>
+<a class="btn btn-crema" id="heroWa" href="#" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+</div>
+</div>
+</header>
+<section class="trust" aria-label="Por qué comprarnos">
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg><span><strong>Foto real antes de pagar</strong>Cada pieza es distinta: ves la tuya.</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><strong>Zona Sur y CABA</strong>Entregas en puntos de encuentro.</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><span><strong>Envíos a todo el país</strong>El envío lo paga el comprador.</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M2.5 10h19"/><path d="M6.5 14.5h3"/></svg><span><strong>Transferencia o efectivo</strong>Efectivo solo en entregas en mano.</span></div>
+</section>
+<section class="toolbar">
+<input id="search" class="search" type="search" placeholder="Buscá: imperial, bombillón, Baldo, CMB-IMP..." aria-label="Buscar productos" />
+<div class="filters" id="filters"></div>
+</section>
+<main>
+<div id="catalogo"><div class="fallback">Cargando precios al día...</div></div>
+<section class="pasos" aria-label="Cómo comprar">
+<h2 class="display">Cómo comprar</h2>
+<ol>
+<li><b>1</b>Sumá lo que te guste al pedido, o tocá "Pedir" en un producto.</li>
+<li><b>2</b>Te mandamos la foto de la unidad exacta y te la reservamos 24 horas.</li>
+<li><b>3</b>Pagás por transferencia (o efectivo si es en mano) y coordinamos la entrega o el envío.</li>
+</ol>
+</section>
+</main>
+<footer>
+<p>Precios en pesos argentinos, válidos hasta la fecha que figura en cada producto. Entregas en puntos de encuentro de Zona Sur y CABA; envíos a todo el país a cargo del comprador (al interior, solo transferencia).</p>
+<p>Derecho de revocación: tenés 10 días corridos desde la entrega para arrepentirte de la compra (art. 34, Ley 24.240).
+<button type="button" class="link-btn" onclick="openArrep()">Botón de arrepentimiento</button>
+</p>
+<p>Instagram <a href="https://instagram.com/yerbas_mala" target="_blank" rel="noopener">@yerbas_mala</a></p>
+</footer>
+<div class="bag" id="bag" role="region" aria-label="Tu pedido">
+<div class="bag-in">
+<div class="bag-info"><span id="bagCount">0 productos</span><b id="bagTotal">$0</b><button class="clear" type="button" onclick="clearBag()">vaciar</button></div>
+<a class="btn btn-terra" id="bagWa" href="#" target="_blank" rel="noopener">Enviar pedido</a>
+</div>
+</div>
+<div id="modalArrep" class="modal-bg" role="dialog" aria-modal="true" aria-labelledby="arrepTitle">
+<div class="modal">
+<h3 id="arrepTitle">Botón de arrepentimiento</h3>
+<p>Podés revocar tu compra dentro de los 10 días corridos desde la entrega (art. 34, Ley 24.240). Completá tus datos y se abre un mail con la fecha y la hora. Si no se abre, escribinos a <b id="arrepMail"></b>.</p>
+<label for="arrepNombre">Nombre y usuario de Instagram</label>
+<input id="arrepNombre" type="text" placeholder="Ej: Juan Pérez (@juanp)" />
+<label for="arrepPedido">Producto y fecha de compra</label>
+<input id="arrepPedido" type="text" placeholder="Ej: Combo Imperial, 20/12" />
+<div class="modal-acts">
+<button type="button" class="btn btn-linea" onclick="closeArrep()">Cancelar</button>
+<button type="button" class="btn btn-verde" onclick="sendArrep()">Enviar aviso</button>
+</div>
+</div>
+</div>
+<script>
+// ===== Configuración =====
+const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSBs0XBmYrctaePhpW0Xpr8Iq5hmNo4e2GfhHMfAhsNNBc2G4dUkqHMrImnlKvGFEwzJc2P0ZcfyGSI/pub?output=csv";
+const WA_NUMBER = "5491124679749";          // WhatsApp de Yerba Mala (formato internacional, sin +)
+const IG_URL = "https://ig.me/m/yerbas_mala";
+const EMAIL_ARREPENTIMIENTO = "escurridisorex@gmail.com";
+const ORDEN_CATEGORIAS = ["Combo", "Mate", "Bombilla", "Canasta", "Accesorio", "Yerba"];
+// ===== Utilidades =====
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+function parseCSV(text) {
+const rows = []; let row = [], val = "", q = false;
+for (let i = 0; i < text.length; i++) {
+const c = text[i], n = text[i + 1];
+if (c === '"' && q && n === '"') { val += '"'; i++; }
+else if (c === '"') { q = !q; }
+else if (c === ',' && !q) { row.push(val.trim()); val = ""; }
+else if ((c === '\n' || c === '\r') && !q) {
+if (val !== "" || row.length) { row.push(val.trim()); rows.push(row); row = []; val = ""; }
+} else { val += c; }
+}
+if (val !== "" || row.length) { row.push(val.trim()); rows.push(row); }
+return rows;
+}
+// "$51,000" o "$51.000" -> 51000 (ignora centavos si vinieran como ",00" o ".00")
+function toNumber(raw) {
+const s = String(raw || "").replace(/[^0-9.,]/g, "").replace(/[.,]\d{2}$/, "");
+const d = s.replace(/[^0-9]/g, "");
+return d ? Number(d) : 0;
+}
+const ars = (n) => n ? "$" + n.toLocaleString("es-AR") : "Consultar";
+// Acepta 2027-01-20 o 20/01/2027
+function parseFecha(s) {
+s = String(s || "").trim();
+let m = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+if (m) return new Date(+m[1], +m[2] - 1, +m[3], 23, 59, 59);
+m = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})/);
+if (m) return new Date(+m[3], +m[2] - 1, +m[1], 23, 59, 59);
+return null;
+}
+const ddmm = (d) => d ? String(d.getDate()).padStart(2, "0") + "/" + String(d.getMonth() + 1).padStart(2, "0") : "";
+function imgUrl(url) {
+if (!url) return "";
+const m = url.match(/\/file\/d\/([a-zA-Z0-9_-]+)/) || url.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+return (m && url.includes("drive.google.com")) ? `https://drive.google.com/thumbnail?id=${m[1]}&sz=w1000` : url;
+}
+// Separa "Combo Imperial (Imperial Premium + Bombilla + Canasta)" en nombre e incluye
+function splitNombre(n) {
+const m = String(n).match(/^(.*?)\s*\((.*)\)\s*$/);
+return m ? { titulo: m[1], incluye: m[2] } : { titulo: n, incluye: "" };
+}
+const ICONOS = {
+Combo: '<path d="M7 9h10l-1 11H8z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/><path d="M4 21h16"/>',
+Mate: '<path d="M7 8h10c0 6-1.5 12-5 12S7 14 7 8z"/><path d="M6 8h12"/><path d="M14 8l4-6"/>',
+Bombilla: '<path d="M6 21l12-16"/><path d="M16 3l3 3"/><ellipse cx="7" cy="19.5" rx="2.4" ry="1.4" transform="rotate(-53 7 19.5)"/>',
+Canasta: '<path d="M4 10h16l-2 10H6z"/><path d="M8 10a4 4 0 0 1 8 0"/><path d="M9 14v3M12 14v3M15 14v3"/>',
+Accesorio: '<rect x="8" y="5" width="8" height="16" rx="2"/><path d="M10 2h4v3h-4z"/><path d="M8 10h8"/>',
+Yerba: '<path d="M6 4h12v16H6z"/><path d="M6 8h12"/><path d="M12 11c-2 2-2 5 0 6 2-1 2-4 0-6z"/>'
+};
+const icono = (cat) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICONOS[cat] || ICONOS.Mate}</svg>`;
+function waLink(texto) { return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(texto)}`; }
+// ===== Estado =====
+let items = [];
+let filtro = "Todos";
+let busqueda = "";
+const bolsa = new Map(); // sku -> item
+// ===== Render =====
+function renderFilters() {
+const presentes = ORDEN_CATEGORIAS.filter(c => items.some(i => i.categoria === c));
+const otras = [...new Set(items.map(i => i.categoria))].filter(c => c && !presentes.includes(c));
+const cats = ["Todos", ...presentes, ...otras];
+$("filters").innerHTML = cats.map(c =>
+`<button class="chip ${c === filtro ? "on" : ""}" type="button" data-cat="${esc(c)}">${esc(c === "Todos" ? "Todo" : (/[aeiou]$/i.test(c) ? c + "s" : c))}</button>`
+).join("");
+}
+function card(i) {
+const enBolsa = bolsa.has(i.sku);
+const foto = i.foto
+? `<img src="${esc(i.foto)}" alt="${esc(i.titulo)}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',innerHTML:'<span>Foto real por mensaje</span>'}))" />`
+: `<div class="ph">${icono(i.categoria)}<span>Te mandamos la foto real<br>de tu unidad</span></div>`;
+const pocas = i.stock > 0 && i.stock <= 2 ? `<span class="badge low">Quedan ${i.stock}</span>` : "";
+const tag = i.tipo === "combo" ? `<span class="badge">Combo</span>` : "";
+const msg = `¡Hola! Me interesa ${i.titulo} (${i.sku}) de ${ars(i.precio)}. ¿Me mandás foto de la unidad disponible?`;
+return `
+<article class="card ${i.tipo === "combo" ? "combo" : ""}">
+<div class="thumb">${foto}${tag}${pocas}</div>
+<div class="body">
+<span class="sku">${esc(i.categoria)} · ${esc(i.sku)}</span>
+<h3 class="name">${esc(i.titulo)}</h3>
+${i.incluye ? `<p class="incl">Incluye: ${esc(i.incluye)}</p>` : ""}
+<div class="price">${ars(i.precio)}</div>
+${i.vigente ? `<div class="vig">Precio vigente hasta el ${ddmm(i.vigente)}</div>` : ""}
+<div class="acts">
+<a class="btn ${i.tipo === "combo" ? "btn-terra" : "btn-verde"}" href="${waLink(msg)}" target="_blank" rel="noopener" data-sku="${esc(i.sku)}" data-ev="pedir">Pedir por WhatsApp</a>
+<button class="btn btn-linea ${enBolsa ? "added" : ""}" type="button" data-add="${esc(i.sku)}">${enBolsa ? "✓ En tu pedido" : "+ Sumar al pedido"}</button>
+</div>
+</div>
+</article>`;
+}
+function renderItems() {
+const box = $("catalogo");
+const q = busqueda.trim().toLowerCase();
+const list = items.filter(i =>
+(filtro === "Todos" || i.categoria === filtro) &&
+(!q || (i.nombre + " " + i.sku + " " + i.categoria).toLowerCase().includes(q))
+);
+if (!list.length) {
+box.innerHTML = `<div class="grid"><div class="fallback"><strong>No encontramos eso en stock ahora.</strong><a class="btn btn-verde" href="${waLink("¡Hola! Estoy buscando " + busqueda + ". ¿Tienen?")}" target="_blank" rel="noopener">Preguntanos por WhatsApp</a></div></div>`;
+return;
+}
+const combos = list.filter(i => i.tipo === "combo");
+const resto = list.filter(i => i.tipo !== "combo");
+let html = "";
+if (combos.length) {
+html += `<h2 class="sec-title display" id="combos">Combos</h2><p class="sec-sub">Todo lo que necesitás para empezar a matear, en un solo pedido.</p><div class="grid combos">${combos.map(card).join("")}</div>`;
+}
+if (resto.length) {
+html += `<h2 class="sec-title display">${combos.length ? "Armalo a tu gusto" : esc(filtro === "Todos" ? "Productos" : filtro)}</h2><p class="sec-sub">Sumá una yerba o una bombilla a tu combo en el mismo envío.</p><div class="grid">${resto.map(card).join("")}</div>`;
+}
+box.innerHTML = html;
+}
+function renderBag() {
+const arr = [...bolsa.values()];
+const total = arr.reduce((s, i) => s + i.precio, 0);
+$("bag").classList.toggle("show", arr.length > 0);
+$("bagCount").textContent = arr.length === 1 ? "1 producto" : `${arr.length} productos`;
+$("bagTotal").textContent = ars(total);
+const lineas = arr.map(i => `• ${i.titulo} (${i.sku}) ${ars(i.precio)}`).join("\n");
+$("bagWa").href = waLink(`¡Hola! Quiero hacer este pedido:\n${lineas}\nTotal: ${ars(total)}\n¿Me mandás fotos de las unidades disponibles?`);
+}
+window.clearBag = () => { bolsa.clear(); renderBag(); renderItems(); };
+// ===== Eventos =====
+$("filters").addEventListener("click", e => {
+const b = e.target.closest("[data-cat]"); if (!b) return;
+filtro = b.dataset.cat; renderFilters(); renderItems();
+});
+$("catalogo").addEventListener("click", e => {
+const b = e.target.closest("[data-add]"); if (!b) return;
+const it = items.find(i => i.sku === b.dataset.add); if (!it) return;
+bolsa.has(it.sku) ? bolsa.delete(it.sku) : bolsa.set(it.sku, it);
+renderBag(); renderItems();
+});
+$("search").addEventListener("input", e => { busqueda = e.target.value; renderItems(); });
+window.openArrep = () => $("modalArrep").classList.add("open");
+window.closeArrep = () => $("modalArrep").classList.remove("open");
+window.sendArrep = () => {
+const nombre = $("arrepNombre").value.trim() || "No indicado";
+const pedido = $("arrepPedido").value.trim() || "No indicado";
+const fecha = new Date().toLocaleString("es-AR");
+const asunto = encodeURIComponent(`[Arrepentimiento Ley 24.240] ${nombre}`);
+const cuerpo = encodeURIComponent(`Solicito revocar mi compra (art. 34, Ley 24.240).\n\nFecha y hora: ${fecha}\nNombre / IG: ${nombre}\nProducto / fecha de compra: ${pedido}`);
+window.location.href = `mailto:${EMAIL_ARREPENTIMIENTO}?subject=${asunto}&body=${cuerpo}`;
+closeArrep();
+};
+$("arrepMail").textContent = EMAIL_ARREPENTIMIENTO;
+$("heroWa").href = waLink("¡Hola! Vi el catálogo de Yerba Mala y quiero hacer una consulta.");
+// ===== Carga =====
+async function init() {
+try {
+const res = await fetch(CSV_URL, { cache: "no-store" });
+if (!res.ok) throw new Error("CSV " + res.status);
+const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+items = parseCSV(await res.text()).slice(1).map(r => {
+const { titulo, incluye } = splitNombre(r[2] || "");
+return {
+sku: r[0] || "", categoria: r[1] || "", nombre: r[2] || "", titulo, incluye,
+precio: toNumber(r[3]), tipo: (r[4] || "").toLowerCase(),
+stock: parseInt(r[5], 10) || 0, estado: (r[6] || "").toLowerCase(),
+vigente: parseFecha(r[7]), foto: imgUrl(r[8] || "")
+};
+}).filter(i => i.sku && i.estado === "activo" && i.stock > 0 && i.precio > 0 && i.vigente && i.vigente >= hoy);
+const pos = (c) => { const k = ORDEN_CATEGORIAS.indexOf(c); return k === -1 ? 99 : k; };
+items.sort((a, b) => (a.tipo === "combo" ? -1 : 0) - (b.tipo === "combo" ? -1 : 0) || pos(a.categoria) - pos(b.categoria));
+if (!items.length) throw new Error("sin productos");
+renderFilters(); renderItems();
+} catch (e) {
+$("filters").innerHTML = "";
+$("catalogo").innerHTML = `<div class="grid"><div class="fallback"><strong>Consultá precios y stock al día por mensaje</strong><a class="btn btn-terra" href="${waLink("¡Hola! Quiero consultar precios y stock.")}" target="_blank" rel="noopener">Escribinos por WhatsApp</a><br><br><a href="${IG_URL}" target="_blank" rel="noopener">o por Instagram @yerbas_mala</a></div></div>`;
+}
+}
+init();
+</script>
+</body>
+</html>
